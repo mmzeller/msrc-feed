@@ -1,0 +1,35 @@
+name: Refresh Microsoft feed
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: msrc-feed
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Pull Microsoft security update data
+        run: node scripts/msrc.mjs
+
+      - name: Commit msrc.json if it changed
+        run: |
+          git add msrc.json
+          if git diff --cached --quiet; then
+            echo "Nothing new from Microsoft."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Microsoft feed"
+          git push
