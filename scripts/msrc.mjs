@@ -99,9 +99,44 @@ function records(doc, cut) {
     const edgeOnly = pool.length > 0 && pool.every((n) => /\bEdge\b/i.test(n));
     const chromium = tags.has('Chrome') || /^Chromium\b/i.test(title);
     const oob = !edgeOnly && !chromium && !noAction && Math.abs(released - patchTuesday(released)) > 1.5 * DAY;
-    out.push({ cve, title, released: new Date(released).toISOString(), severity, exploited, score, oob, noAction, names, tags: [...tags] });
+    const fixes = fixesFor(v, map);
+    out.push({ cve, title, released: new Date(released).toISOString(), severity, exploited, score, oob, noAction, names, tags: [...tags], fixes });
   }
   return out;
+}
+
+// Short product label for a fix: "Windows 11 Version 24H2 for x64-based Systems" -> "Windows 11 24H2".
+function shortName(n) {
+  return String(n)
+    .replace(/\s*\((Server Core installation|Click-to-Run|C2R)\)/gi, '')
+    .replace(/\s+for\s+(x64|x86|ARM64|Itanium|32-bit|64-bit)[- ]?(based\s+)?(Systems|editions)\b/gi, '')
+    .replace(/^Windows (\d+) Version /i, 'Windows $1 ')
+    .replace(/\s+Service Pack (\d+)/i, ' SP$1')
+    .trim();
+}
+
+let sampleLogged = false;
+
+// Microsoft lists each fix as a "Remediation": a KB number and/or fixed build, per affected product.
+function fixesFor(v, map) {
+  const byKey = new Map();
+  for (const r of v.Remediations || []) {
+    const desc = strip(val(r.Description));
+    const kbm = desc.match(/^(?:KB)?(\d{6,8})$/i);
+    const kb = kbm ? kbm[1] : '';
+    const build = strip(val(r.FixedBuild));
+    if (!kb && !build) continue;
+    if (!sampleLogged) {
+      sampleLogged = true;
+      console.log('Sample remediation:', JSON.stringify({ ...r, AffectedFiles: undefined, ProductID: (r.ProductID || []).slice(0, 3) }).slice(0, 600));
+    }
+    const key = kb || 'build:' + build;
+    const f = byKey.get(key) || { kb, build, on: new Set() };
+    if (!f.build && build) f.build = build;
+    for (const id of r.ProductID || []) { const n = map[String(id)]; if (n) f.on.add(shortName(n)); }
+    byKey.set(key, f);
+  }
+  return [...byKey.values()].map((f) => ({ kb: f.kb, build: f.build, on: [...f.on].sort() }));
 }
 
 function merge(a, b) {
@@ -116,6 +151,7 @@ function merge(a, b) {
     noAction: a.noAction && b.noAction,
     names: [...new Set([...a.names, ...b.names])],
     tags: [...new Set([...a.tags, ...b.tags])],
+    fixes: [...a.fixes, ...b.fixes.filter((f) => !a.fixes.some((x) => (x.kb || x.build) === (f.kb || f.build)))],
   };
 }
 
