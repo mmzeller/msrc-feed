@@ -94,7 +94,7 @@ function records(doc, cut) {
     const severity = SEVERITIES.find((s) => threats.some((x) => x.toLowerCase() === s.toLowerCase())) || '';
     const exploited = threats.some((x) => /Exploited:\s*Yes/i.test(x));
     const score = Math.max(0, ...(v.CVSSScoreSets || []).map((s) => Number(s.BaseScore) || 0));
-    const title = strip(val(v.Title)).replace(/^Chromium:\s*CVE-\d+-\d+\s*/i, 'Chromium: ');
+    const title = strip(val(v.Title)).replace(/^Chromium:?\s*CVE-\d+-\d+:?\s*/i, 'Chromium: ');
     const pool = names.length ? names : [...tags].filter((t) => !/^(Chrome|Microsoft)$/i.test(t));
     const edgeOnly = pool.length > 0 && pool.every((n) => /\bEdge\b/i.test(n));
     const chromium = tags.has('Chrome') || /^Chromium\b/i.test(title);
