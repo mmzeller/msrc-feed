@@ -1,6 +1,6 @@
 {
  "source": "Microsoft Security Update Guide (CVRF API v3.0)",
- "updated": "2026-12-14T13:29:55.245Z",
+ "updated": "2026-12-14T13:33:24.848Z",
  "windowDays": 60,
  "months": [
   "2026-Dec",
@@ -45791,7 +45791,7 @@
    "severity": "",
    "exploited": false,
    "score": 0,
-   "oob": true,
+   "oob": false,
    "noAction": false,
    "names": [],
    "tags": [
@@ -45806,7 +45806,7 @@
    "severity": "",
    "exploited": false,
    "score": 0,
-   "oob": true,
+   "oob": false,
    "noAction": false,
    "names": [],
    "tags": [
@@ -45821,7 +45821,7 @@
    "severity": "",
    "exploited": false,
    "score": 0,
-   "oob": true,
+   "oob": false,
    "noAction": false,
    "names": [],
    "tags": [
@@ -45836,7 +45836,7 @@
    "severity": "",
    "exploited": false,
    "score": 0,
-   "oob": true,
+   "oob": false,
    "noAction": false,
    "names": [],
    "tags": [
@@ -45851,7 +45851,7 @@
    "severity": "",
    "exploited": false,
    "score": 0,
-   "oob": true,
+   "oob": false,
    "noAction": false,
    "names": [],
    "tags": [
@@ -45866,7 +45866,7 @@
    "severity": "",
    "exploited": false,
    "score": 0,
-   "oob": true,
+   "oob": false,
    "noAction": false,
    "names": [],
    "tags": [
@@ -45881,7 +45881,7 @@
    "severity": "",
    "exploited": false,
    "score": 0,
-   "oob": true,
+   "oob": false,
    "noAction": false,
    "names": [],
    "tags": [
@@ -45896,7 +45896,7 @@
    "severity": "",
    "exploited": false,
    "score": 0,
-   "oob": true,
+   "oob": false,
    "noAction": false,
    "names": [],
    "tags": [
@@ -49177,7 +49177,7 @@
    "severity": "Important",
    "exploited": false,
    "score": 8.8,
-   "oob": true,
+   "oob": false,
    "noAction": false,
    "names": [
     "azl3 libxslt 1.1.43-3 on Azure Linux 3.0",
