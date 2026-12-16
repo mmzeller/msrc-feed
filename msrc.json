@@ -1,13 +1,13 @@
 {
  "source": "Microsoft Security Update Guide (CVRF API v3.0)",
- "updated": "2026-12-16T05:59:01.948Z",
+ "updated": "2026-12-16T17:19:41.332Z",
  "windowDays": 60,
  "months": [
   "2026-Dec",
   "2026-Nov",
   "2026-Oct"
  ],
- "count": 3813,
+ "count": 3804,
  "records": [
   {
    "cve": "CVE-2026-147852",
@@ -243582,150 +243582,6 @@
    "tags": [
     "AAD App Proxy",
     "Microsoft"
-   ],
-   "fixes": []
-  },
-  {
-   "cve": "CVE-2026-98617",
-   "title": "eth: fbnic: use the Rx queue napi pointer to find the napi vector",
-   "released": "2026-10-20T22:24:31.000Z",
-   "severity": "",
-   "exploited": false,
-   "score": 0,
-   "oob": true,
-   "noAction": false,
-   "names": [],
-   "tags": [
-    "Mariner",
-    "Linux"
-   ],
-   "fixes": []
-  },
-  {
-   "cve": "CVE-2026-98818",
-   "title": "mm/slab: do not wake up kswapd in __kfree_rcu_sheaf()",
-   "released": "2026-10-20T22:24:22.000Z",
-   "severity": "",
-   "exploited": false,
-   "score": 0,
-   "oob": true,
-   "noAction": false,
-   "names": [],
-   "tags": [
-    "Mariner",
-    "Linux"
-   ],
-   "fixes": []
-  },
-  {
-   "cve": "CVE-2026-98806",
-   "title": "octeontx2-pf: Fix aura BPID assignment when CONFIG_DCB is enabled",
-   "released": "2026-10-20T22:24:17.000Z",
-   "severity": "",
-   "exploited": false,
-   "score": 0,
-   "oob": true,
-   "noAction": false,
-   "names": [],
-   "tags": [
-    "Mariner",
-    "Linux"
-   ],
-   "fixes": []
-  },
-  {
-   "cve": "CVE-2026-98788",
-   "title": "futex: Fix private hash use-after-free on resize",
-   "released": "2026-10-20T22:24:08.000Z",
-   "severity": "",
-   "exploited": false,
-   "score": 0,
-   "oob": true,
-   "noAction": false,
-   "names": [],
-   "tags": [
-    "Mariner",
-    "Linux"
-   ],
-   "fixes": []
-  },
-  {
-   "cve": "CVE-2026-98376",
-   "title": "bpf: Use array_map_meta_equal for percpu array inner map replacement",
-   "released": "2026-10-20T22:23:54.000Z",
-   "severity": "",
-   "exploited": false,
-   "score": 0,
-   "oob": true,
-   "noAction": false,
-   "names": [],
-   "tags": [
-    "Mariner",
-    "Linux"
-   ],
-   "fixes": []
-  },
-  {
-   "cve": "CVE-2026-98562",
-   "title": "net: libwx: fix races in Tx timestamp handling",
-   "released": "2026-10-20T22:23:47.000Z",
-   "severity": "",
-   "exploited": false,
-   "score": 0,
-   "oob": true,
-   "noAction": false,
-   "names": [],
-   "tags": [
-    "Mariner",
-    "Linux"
-   ],
-   "fixes": []
-  },
-  {
-   "cve": "CVE-2026-98444",
-   "title": "xfs: drop dquot flush lock when we can't find a buffer to flush",
-   "released": "2026-10-20T22:23:31.000Z",
-   "severity": "",
-   "exploited": false,
-   "score": 0,
-   "oob": true,
-   "noAction": false,
-   "names": [],
-   "tags": [
-    "Mariner",
-    "Linux"
-   ],
-   "fixes": []
-  },
-  {
-   "cve": "CVE-2026-98431",
-   "title": "RDMA/uverbs: Fix mmap_lock/disassociation_lock circular dependency",
-   "released": "2026-10-20T22:23:24.000Z",
-   "severity": "",
-   "exploited": false,
-   "score": 0,
-   "oob": true,
-   "noAction": false,
-   "names": [],
-   "tags": [
-    "Mariner",
-    "Linux"
-   ],
-   "fixes": []
-  },
-  {
-   "cve": "CVE-2026-98318",
-   "title": "smb: client: validate absolute native symlink targets before NT fixups",
-   "released": "2026-10-20T22:23:22.000Z",
-   "severity": "",
-   "exploited": false,
-   "score": 0,
-   "oob": true,
-   "noAction": false,
-   "names": [],
-   "tags": [
-    "Mariner",
-    "Linux"
    ],
    "fixes": []
   }
