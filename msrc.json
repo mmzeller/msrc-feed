@@ -1,6 +1,6 @@
 {
  "source": "Microsoft Security Update Guide (CVRF API v3.0)",
- "updated": "2026-12-17T00:11:40.270Z",
+ "updated": "2026-12-17T05:58:33.563Z",
  "windowDays": 60,
  "months": [
   "2026-Dec",
@@ -118688,7 +118688,7 @@
   },
   {
    "cve": "CVE-2026-145705",
-   "title": "HTTP.sys Information Disclosure Vulnerability",
+   "title": "Windows HTTP.sys Information Disclosure Vulnerability",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
