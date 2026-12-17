@@ -1,14 +1,66 @@
 {
  "source": "Microsoft Security Update Guide (CVRF API v3.0)",
- "updated": "2026-12-16T17:19:41.332Z",
+ "updated": "2026-12-17T00:11:40.270Z",
  "windowDays": 60,
  "months": [
   "2026-Dec",
   "2026-Nov",
   "2026-Oct"
  ],
- "count": 3804,
+ "count": 3806,
  "records": [
+  {
+   "cve": "CVE-2026-126882",
+   "title": "Chromium: Information leak",
+   "released": "2026-12-16T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 3.1,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.98",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-134401",
+   "title": "Chromium: Improper input validation",
+   "released": "2026-12-16T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.45",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
   {
    "cve": "CVE-2026-147852",
    "title": "Chromium: Improper input validation in FileSystem in Google Chrome",
@@ -121304,129 +121356,209 @@
    "cve": "CVE-2026-125347",
    "title": "Chromium: Incorrect authorization",
    "released": "2026-11-21T08:00:00.000Z",
-   "severity": "",
+   "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 9.6,
    "oob": false,
    "noAction": false,
-   "names": [],
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
    "tags": [
     "Microsoft Edge (Chromium-based)",
     "Chrome"
    ],
-   "fixes": []
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.33",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
   },
   {
    "cve": "CVE-2026-126855",
    "title": "Chromium: Missing authorization",
    "released": "2026-11-21T08:00:00.000Z",
-   "severity": "",
+   "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 6.8,
    "oob": false,
    "noAction": false,
-   "names": [],
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
    "tags": [
     "Microsoft Edge (Chromium-based)",
     "Chrome"
    ],
-   "fixes": []
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.33",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
   },
   {
    "cve": "CVE-2026-126860",
    "title": "Chromium: Incorrect authorization",
    "released": "2026-11-21T08:00:00.000Z",
-   "severity": "",
+   "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
-   "names": [],
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
    "tags": [
     "Microsoft Edge (Chromium-based)",
     "Chrome"
    ],
-   "fixes": []
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.33",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
   },
   {
    "cve": "CVE-2026-126867",
    "title": "Chromium: Use after free",
    "released": "2026-11-21T08:00:00.000Z",
-   "severity": "",
+   "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
-   "names": [],
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
    "tags": [
     "Microsoft Edge (Chromium-based)",
     "Chrome"
    ],
-   "fixes": []
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.33",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
   },
   {
    "cve": "CVE-2026-126890",
    "title": "Chromium: Out of bounds read",
    "released": "2026-11-21T08:00:00.000Z",
-   "severity": "",
+   "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
-   "names": [],
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
    "tags": [
     "Microsoft Edge (Chromium-based)",
     "Chrome"
    ],
-   "fixes": []
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.33",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
   },
   {
    "cve": "CVE-2026-126899",
    "title": "Chromium: Use after free",
    "released": "2026-11-21T08:00:00.000Z",
-   "severity": "",
+   "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
-   "names": [],
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
    "tags": [
     "Microsoft Edge (Chromium-based)",
     "Chrome"
    ],
-   "fixes": []
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.33",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
   },
   {
    "cve": "CVE-2026-126904",
    "title": "Chromium: Use after free",
    "released": "2026-11-21T08:00:00.000Z",
-   "severity": "",
+   "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 7.5,
    "oob": false,
    "noAction": false,
-   "names": [],
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
    "tags": [
     "Microsoft Edge (Chromium-based)",
     "Chrome"
    ],
-   "fixes": []
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.33",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
   },
   {
    "cve": "CVE-2026-126909",
    "title": "Chromium: Use after free",
    "released": "2026-11-21T08:00:00.000Z",
-   "severity": "",
+   "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 9.6,
    "oob": false,
    "noAction": false,
-   "names": [],
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
    "tags": [
     "Microsoft Edge (Chromium-based)",
     "Chrome"
    ],
-   "fixes": []
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.33",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
   },
   {
    "cve": "CVE-2026-130904",
@@ -121513,6 +121645,32 @@
    "severity": "Important",
    "exploited": false,
    "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.33",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-130917",
+   "title": "Chromium: Use after free",
+   "released": "2026-11-21T08:00:00.000Z",
+   "severity": "Moderate",
+   "exploited": false,
+   "score": 8.3,
    "oob": false,
    "noAction": false,
    "names": [
@@ -124094,32 +124252,6 @@
    "severity": "Moderate",
    "exploited": false,
    "score": 8.8,
-   "oob": false,
-   "noAction": false,
-   "names": [
-    "Microsoft Edge (Chromium-based)"
-   ],
-   "tags": [
-    "Microsoft Edge (Chromium-based)",
-    "Chrome"
-   ],
-   "fixes": [
-    {
-     "kb": "",
-     "build": "158.0.4370.33",
-     "on": [
-      "Microsoft Edge (Chromium-based)"
-     ]
-    }
-   ]
-  },
-  {
-   "cve": "CVE-2026-130917",
-   "title": "Chromium: Use after free",
-   "released": "2026-11-20T16:36:57.000Z",
-   "severity": "Moderate",
-   "exploited": false,
-   "score": 8.3,
    "oob": false,
    "noAction": false,
    "names": [
@@ -171671,6 +171803,13 @@
      "on": [
       "Aspire Dashboard",
       "Aspire.Dashboard.Sdk.linux-x64 on Linux"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "17.0.2",
+     "on": [
+      "Aspire Dashboard"
      ]
     }
    ]
