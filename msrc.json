@@ -1,14 +1,185 @@
 {
  "source": "Microsoft Security Update Guide (CVRF API v3.0)",
- "updated": "2026-12-17T05:58:33.563Z",
+ "updated": "2026-12-18T00:40:35.122Z",
  "windowDays": 60,
  "months": [
   "2026-Dec",
   "2026-Nov",
   "2026-Oct"
  ],
- "count": 3806,
+ "count": 3815,
  "records": [
+  {
+   "cve": "CVE-2026-109489",
+   "title": "Microsoft Entra ID Elevation of Privilege Vulnerability",
+   "released": "2026-12-17T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 8.1,
+   "oob": false,
+   "noAction": true,
+   "names": [
+    "Microsoft Entra ID"
+   ],
+   "tags": [
+    "Microsoft Entra ID",
+    "Microsoft"
+   ],
+   "fixes": []
+  },
+  {
+   "cve": "CVE-2026-116716",
+   "title": "Azure AI Foundry Information Disclosure Vulnerability",
+   "released": "2026-12-17T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 8.6,
+   "oob": false,
+   "noAction": true,
+   "names": [
+    "Azure AI Foundry"
+   ],
+   "tags": [
+    "Azure AI Foundry",
+    "Microsoft"
+   ],
+   "fixes": []
+  },
+  {
+   "cve": "CVE-2026-122186",
+   "title": "Microsoft Dataverse Elevation of Privilege Vulnerability",
+   "released": "2026-12-17T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.3,
+   "oob": false,
+   "noAction": true,
+   "names": [
+    "Microsoft Dataverse"
+   ],
+   "tags": [
+    "Microsoft Dataverse",
+    "Microsoft"
+   ],
+   "fixes": []
+  },
+  {
+   "cve": "CVE-2026-124115",
+   "title": "M365 Copilot Information Disclosure Vulnerability",
+   "released": "2026-12-17T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 8.6,
+   "oob": false,
+   "noAction": true,
+   "names": [
+    "Microsoft 365 Copilot",
+    "Microsoft 365 Copilot's Business Chat"
+   ],
+   "tags": [
+    "M365 Copilot",
+    "Microsoft"
+   ],
+   "fixes": []
+  },
+  {
+   "cve": "CVE-2026-124132",
+   "title": "M365 Copilot Information Disclosure Vulnerability",
+   "released": "2026-12-17T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 8.2,
+   "oob": false,
+   "noAction": true,
+   "names": [
+    "Microsoft 365 Copilot"
+   ],
+   "tags": [
+    "M365 Copilot",
+    "Microsoft"
+   ],
+   "fixes": []
+  },
+  {
+   "cve": "CVE-2026-125148",
+   "title": "Microsoft Purview Elevation of Privilege Vulnerability",
+   "released": "2026-12-17T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.8,
+   "oob": false,
+   "noAction": true,
+   "names": [
+    "Microsoft Purview"
+   ],
+   "tags": [
+    "Microsoft Purview",
+    "Microsoft"
+   ],
+   "fixes": []
+  },
+  {
+   "cve": "CVE-2026-125457",
+   "title": "M365 Copilot Information Disclosure Vulnerability",
+   "released": "2026-12-17T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 8.1,
+   "oob": false,
+   "noAction": true,
+   "names": [
+    "Microsoft 365 Copilot"
+   ],
+   "tags": [
+    "M365 Copilot",
+    "Microsoft"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "2.20261110.59.0",
+     "on": [
+      "Microsoft 365 Copilot"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-136560",
+   "title": "Azure Synapse Spoofing Vulnerability",
+   "released": "2026-12-17T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 7.4,
+   "oob": false,
+   "noAction": true,
+   "names": [
+    "Azure Synapse"
+   ],
+   "tags": [
+    "Azure Synapse",
+    "Microsoft"
+   ],
+   "fixes": []
+  },
+  {
+   "cve": "CVE-2026-139928",
+   "title": "Microsoft Exchange Online Spoofing Vulnerability",
+   "released": "2026-12-17T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 7.5,
+   "oob": false,
+   "noAction": true,
+   "names": [
+    "Microsoft Exchange Online"
+   ],
+   "tags": [
+    "Microsoft Exchange Online",
+    "Microsoft"
+   ],
+   "fixes": []
+  },
   {
    "cve": "CVE-2026-126882",
    "title": "Chromium: Information leak",
