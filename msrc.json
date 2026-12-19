@@ -1,14 +1,5786 @@
 {
  "source": "Microsoft Security Update Guide (CVRF API v3.0)",
- "updated": "2026-12-18T00:40:35.122Z",
+ "updated": "2026-12-19T05:20:39.192Z",
  "windowDays": 60,
  "months": [
   "2026-Dec",
   "2026-Nov",
   "2026-Oct"
  ],
- "count": 3815,
+ "count": 4037,
  "records": [
+  {
+   "cve": "CVE-2026-153096",
+   "title": "Chromium: Type confusion in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153097",
+   "title": "Chromium: Use after free in UI in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153098",
+   "title": "Chromium: Use after free in Bluetooth in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153099",
+   "title": "Chromium: Use after free in Ruby in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153100",
+   "title": "Chromium: Use after free in BFCache in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153101",
+   "title": "Chromium: Use after free in CSS in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153102",
+   "title": "Chromium: Use after free in Contextual Tasks in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153103",
+   "title": "Chromium: Use after free in PDF in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153104",
+   "title": "Chromium: Use after free in Parser in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153105",
+   "title": "Chromium: Use after free in Views in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153107",
+   "title": "Chromium: Use after free in ServiceWorker in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153108",
+   "title": "Chromium: Race condition in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 7.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153109",
+   "title": "Chromium: Use after free in Loader in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153110",
+   "title": "Chromium: Use after free in WebUI in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153111",
+   "title": "Chromium: Concurrent execution using shared resource with improper synchronization in FileSystem in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153112",
+   "title": "Chromium: Use after free in CSS in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153113",
+   "title": "Chromium: Use after free in DOM in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153114",
+   "title": "Chromium: Integer overflow in Core in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153115",
+   "title": "Chromium: Use after free in Views in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153116",
+   "title": "Chromium: Use after free in Core in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153117",
+   "title": "Chromium: Use after free in WebAppInstalls in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153118",
+   "title": "Chromium: Concurrent execution using shared resource with improper synchronization in CacheStorage in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153119",
+   "title": "Chromium: Use after free in Navigation in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153120",
+   "title": "Chromium: Use after free in Downloads in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153121",
+   "title": "Chromium: Improper input validation in WebView in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153122",
+   "title": "Chromium: Use after free in Scroll in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153123",
+   "title": "Chromium: Use after free in WebAppInstalls in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153124",
+   "title": "Chromium: Use after free in Layout in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153125",
+   "title": "Chromium: Use after free in Serial in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153126",
+   "title": "Chromium: Use after free in Downloads in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153127",
+   "title": "Chromium: Incorrect reference resolution in Downloads in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153128",
+   "title": "Chromium: Use after free in SidePanel in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153129",
+   "title": "Chromium: Type confusion in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153130",
+   "title": "Chromium: Use after free in Paint in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153131",
+   "title": "Chromium: Concurrent execution using shared resource with improper synchronization in Core in Google Chrome on on Windows",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.1,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153132",
+   "title": "Chromium: Use after free in MediaStream in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153133",
+   "title": "Chromium: Integer overflow in Workers in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153135",
+   "title": "Chromium: Improper privilege management in Workers in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.1,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153136",
+   "title": "Chromium: Uninitialized resource in Skia in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153137",
+   "title": "Chromium: Use after free in Preload in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153138",
+   "title": "Chromium: Use after free in Loader in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153139",
+   "title": "Chromium: Use after free in SVG in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153140",
+   "title": "Chromium: Use after free in Safebrowsing in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Low",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153141",
+   "title": "Chromium: Use after free in PDF in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153142",
+   "title": "Chromium: Buffer overflow in PDFium in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153143",
+   "title": "Chromium: Use after free in WebGL in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153144",
+   "title": "Chromium: Use after free in Fullscreen in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153145",
+   "title": "Chromium: Concurrent execution using shared resource with improper synchronization in Canvas in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153146",
+   "title": "Chromium: Out of bounds write in ANGLE in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153147",
+   "title": "Chromium: Type confusion in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153148",
+   "title": "Chromium: Use after free in DOM in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153150",
+   "title": "Chromium: Use after free in Preload in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153151",
+   "title": "Chromium: Use after free in DOM in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153152",
+   "title": "Chromium: Use after free in Views in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153153",
+   "title": "Chromium: Use after free in Sessions in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153154",
+   "title": "Chromium: Use after free in Browser in Google Chrome on on Windows",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153155",
+   "title": "Chromium: Missing authorization in Core in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.1,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153156",
+   "title": "Chromium: Improper input validation in Desktop in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153157",
+   "title": "Chromium: Use after free in WebAudio in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153158",
+   "title": "Chromium: Out of bounds write in Media in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153159",
+   "title": "Chromium: Use after free in Extensions in Google Chrome on on Windows",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 7.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153160",
+   "title": "Chromium: Uninitialized resource in Skia in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Moderate",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153161",
+   "title": "Chromium: Use of released resource in Skia in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153162",
+   "title": "Chromium: Use after free in XML in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153163",
+   "title": "Chromium: Race condition in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Moderate",
+   "exploited": false,
+   "score": 7.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153164",
+   "title": "Chromium: Use after free in Input in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153165",
+   "title": "Chromium: Use after free in WebUI in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 7.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153166",
+   "title": "Chromium: Out of bounds read in CacheStorage in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Low",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153167",
+   "title": "Chromium: Use after free in Autofill in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153168",
+   "title": "Chromium: Use after free in Grid in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153169",
+   "title": "Chromium: Use after free in CSS in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153170",
+   "title": "Chromium: Use after free in Ozone in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153171",
+   "title": "Chromium: Out of bounds write in Dawn in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153172",
+   "title": "Chromium: Use after free in Navigation in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153174",
+   "title": "Chromium: Use after free in Inline in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153175",
+   "title": "Chromium: Use after free in Model in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153176",
+   "title": "Chromium: Use after free in Layout in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153177",
+   "title": "Chromium: Use after free in Input in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153178",
+   "title": "Chromium: Use after free in ViewTransitions in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153179",
+   "title": "Chromium: Use after free in CSS in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153180",
+   "title": "Chromium: Out of bounds read in Video in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153181",
+   "title": "Chromium: Use after free in WebAppInstalls in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153182",
+   "title": "Chromium: Use after free in XML in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153183",
+   "title": "Chromium: Use after free in CSS in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153184",
+   "title": "Chromium: Incorrect authorization in Headless in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153185",
+   "title": "Chromium: Use after free in Inline in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153186",
+   "title": "Chromium: Race condition in Bindings in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153187",
+   "title": "Chromium: Use after free in Inline in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153188",
+   "title": "Chromium: Use after free in CSS in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153189",
+   "title": "Chromium: Use after free in CSS in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153190",
+   "title": "Chromium: Use after free in Ruby in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153191",
+   "title": "Chromium: Use after free in Auth in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153192",
+   "title": "Chromium: Type confusion in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153193",
+   "title": "Chromium: Use after free in Auth in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153194",
+   "title": "Chromium: Use after free in File in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153195",
+   "title": "Chromium: Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153196",
+   "title": "Chromium: Use after free in WebUI in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153197",
+   "title": "Chromium: Use after free in Layout in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153198",
+   "title": "Chromium: Use after free in Messaging in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153199",
+   "title": "Chromium: Use after free in Skia in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153200",
+   "title": "Chromium: Use after free in Ruby in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153201",
+   "title": "Chromium: Incorrect authorization in Core in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153202",
+   "title": "Chromium: Use after free in DOM in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153203",
+   "title": "Chromium: Use after free in Loader in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153204",
+   "title": "Chromium: Use after free in Geometry in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153205",
+   "title": "Chromium: Incorrect authorization in Workers in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153206",
+   "title": "Chromium: Incorrect authorization in FileSystem in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153208",
+   "title": "Chromium: Use after free in Fullscreen in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153209",
+   "title": "Chromium: Missing authorization in MediaCapture in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153210",
+   "title": "Chromium: Incorrect authorization in Canvas in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153211",
+   "title": "Chromium: Use after free in ViewTransitions in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153212",
+   "title": "Chromium: Uninitialized resource in ServiceWorker in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153213",
+   "title": "Chromium: Improper initialization in Simple in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153214",
+   "title": "Chromium: Incorrect authorization in Bindings in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153215",
+   "title": "Chromium: Use after free in Grid in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153216",
+   "title": "Chromium: Use after free in Web Authentication (Passkeys & Security Keys) in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153217",
+   "title": "Chromium: Use after free in DOMStorage in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153218",
+   "title": "Chromium: Non-equivalent data transformation in WebSQL in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Low",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153219",
+   "title": "Chromium: Use after free in Frames in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153220",
+   "title": "Chromium: Use after free in TabStrip in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153221",
+   "title": "Chromium: Use after free in Translate in Google Chrome on on Android",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153222",
+   "title": "Chromium: Type confusion in Workers in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153223",
+   "title": "Chromium: Missing authorization in PDF in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153224",
+   "title": "Chromium: Race condition in Turbolev in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Moderate",
+   "exploited": false,
+   "score": 7.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153225",
+   "title": "Chromium: Use after free in Media in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153228",
+   "title": "Chromium: Use after free in Safebrowsing in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153229",
+   "title": "Chromium: Use after free in WebGL in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153230",
+   "title": "Chromium: Use after free in Blink in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153231",
+   "title": "Chromium: Type confusion in XML in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153232",
+   "title": "Chromium: Buffer overflow in Tint in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153233",
+   "title": "Chromium: Use after free in Canvas in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153234",
+   "title": "Chromium: Out of bounds read in Video in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153235",
+   "title": "Chromium: Use after free in DOM in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153236",
+   "title": "Chromium: Use after free in Safebrowsing in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153238",
+   "title": "Chromium: Use after free in Paint in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153239",
+   "title": "Chromium: Buffer overflow in Device in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153240",
+   "title": "Chromium: Incomplete cleanup in Simple in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153242",
+   "title": "Chromium: Use after free in Layout in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153243",
+   "title": "Chromium: Use after free in Permissions in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153244",
+   "title": "Chromium: Buffer overflow in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153245",
+   "title": "Chromium: Use after free in Omnibox in Google Chrome on on Windows",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153246",
+   "title": "Chromium: Privilege elevation in Sandbox in Google Chrome on on Mac",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Moderate",
+   "exploited": false,
+   "score": 3.1,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153247",
+   "title": "Chromium: Use after free in Inline in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153248",
+   "title": "Chromium: Use after free in Animation in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153249",
+   "title": "Chromium: Type confusion in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153250",
+   "title": "Chromium: Use after free in DOM in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153251",
+   "title": "Chromium: Use after free in Desktop in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153252",
+   "title": "Chromium: Use after free in Editing in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153253",
+   "title": "Chromium: Race condition in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Moderate",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153254",
+   "title": "Chromium: Origin validation error in Downloads in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Moderate",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153255",
+   "title": "Chromium: Use after free in FileSystem in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153256",
+   "title": "Chromium: Use after free in TabStrip in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153257",
+   "title": "Chromium: Incomplete cleanup in PDF in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153258",
+   "title": "Chromium: Free of non-heap memory in XML in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153259",
+   "title": "Chromium: Missing authorization in SiteIsolation in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153260",
+   "title": "Chromium: Use after free in Core in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153261",
+   "title": "Chromium: Race condition in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Moderate",
+   "exploited": false,
+   "score": 7.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153262",
+   "title": "Chromium: Incorrect authorization in Loader in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153263",
+   "title": "Chromium: Incorrect reference resolution in Desktop in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153264",
+   "title": "Chromium: Race condition in Editing in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 5.9,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153265",
+   "title": "Chromium: Buffer overflow in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153266",
+   "title": "Chromium: Type confusion in Turbolev in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153267",
+   "title": "Chromium: Use of released resource in Skia in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153268",
+   "title": "Chromium: Use after free in Network in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153269",
+   "title": "Chromium: Use after free in Workers in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153270",
+   "title": "Chromium: Use after free in SVG in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153271",
+   "title": "Chromium: Use after free in Sessions in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Moderate",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153272",
+   "title": "Chromium: Incorrect authorization in PDF in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.1,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153273",
+   "title": "Chromium: Use after free in Selection in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153274",
+   "title": "Chromium: Use after free in Input in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153275",
+   "title": "Chromium: Use after free in Editing in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153278",
+   "title": "Chromium: Use after free in WebCodecs in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153279",
+   "title": "Chromium: Use after free in Input in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153280",
+   "title": "Chromium: Use after free in BFCache in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153281",
+   "title": "Chromium: Use after free in Navigation in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153282",
+   "title": "Chromium: Use after free in Media in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153283",
+   "title": "Chromium: Use after free in Autofill in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153284",
+   "title": "Chromium: Use after free in SiteIsolation in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153285",
+   "title": "Chromium: Use after free in Navigation in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153286",
+   "title": "Chromium: Use after free in Accessibility in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153287",
+   "title": "Chromium: Use after free in ServiceWorker in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153289",
+   "title": "Chromium: Out of bounds write in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153290",
+   "title": "Chromium: Uninitialized resource in Dawn in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153291",
+   "title": "Chromium: Use after free in PictureInPicture in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153292",
+   "title": "Chromium: Use after free in Canvas in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153293",
+   "title": "Chromium: Incomplete cleanup in GuestView in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Moderate",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153294",
+   "title": "Chromium: Memory corruption in ShapeDetection in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153295",
+   "title": "Chromium: Type confusion in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Moderate",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153296",
+   "title": "Chromium: Use after free in Navigation in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153297",
+   "title": "Chromium: Buffer overflow in Tint in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153298",
+   "title": "Chromium: Incorrect reference resolution in OptimizationGuide in Google Chrome on on Mac",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 5.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153300",
+   "title": "Chromium: Use after free in AppManifest in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153301",
+   "title": "Chromium: Type confusion in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153302",
+   "title": "Chromium: Incorrect authorization in SiteIsolation in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153303",
+   "title": "Chromium: Use after free in MediaStream in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153305",
+   "title": "Chromium: Out of bounds read in Skia in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153306",
+   "title": "Chromium: Use after free in Loader in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153307",
+   "title": "Chromium: Incorrect authorization in Paint in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153308",
+   "title": "Chromium: Buffer overflow in ThreadPool in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153309",
+   "title": "Chromium: UI misrepresentation in Payments in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153310",
+   "title": "Chromium: Incorrect authorization in Cache in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153311",
+   "title": "Chromium: Information leak in Paint in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153312",
+   "title": "Chromium: Information leak in Loader in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153313",
+   "title": "Chromium: Incorrect authorization in Media in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153314",
+   "title": "Chromium: Use after free in MediaCapture in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153315",
+   "title": "Chromium: Use after free in Paint in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153316",
+   "title": "Chromium: Use after free in PageInfo in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153317",
+   "title": "Chromium: Uninitialized resource in Skia in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153318",
+   "title": "Chromium: Use after free in OptimizationGuide in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153319",
+   "title": "Chromium: Missing authorization in Navigation in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.1,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153320",
+   "title": "Chromium: Use after free in Layout in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153321",
+   "title": "Chromium: Use after free in Workers in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153322",
+   "title": "Chromium: Use after free in Bluetooth in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153323",
+   "title": "Chromium: Use after free in Fieldset in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153325",
+   "title": "Chromium: Use after free in CSS in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153326",
+   "title": "Chromium: Use after free in SidePanel in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153327",
+   "title": "Chromium: Concurrent execution using shared resource with improper synchronization in WebCodecs in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153328",
+   "title": "Chromium: Use after free in Omnibox in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153329",
+   "title": "Chromium: Improper state validation in FileSystem in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153330",
+   "title": "Chromium: UI misrepresentation in Autofill in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Low",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153331",
+   "title": "Chromium: Out of bounds write in V8 in Google Chrome",
+   "released": "2026-12-18T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.8,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153288",
+   "title": "Chromium: Improper state validation in History in Google Chrome",
+   "released": "2026-12-18T07:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
   {
    "cve": "CVE-2026-109489",
    "title": "Microsoft Entra ID Elevation of Privilege Vulnerability",
@@ -1031,6 +6803,13 @@
    "fixes": [
     {
      "kb": "",
+     "build": "156.0.4314.153",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
      "build": "159.0.4402.55",
      "on": [
       "Microsoft Edge (Chromium-based)"
@@ -1296,6 +7075,13 @@
     "Chrome"
    ],
    "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.153",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
     {
      "kb": "",
      "build": "159.0.4402.55",
@@ -3361,6 +9147,13 @@
    "fixes": [
     {
      "kb": "",
+     "build": "156.0.4314.153",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
      "build": "159.0.4402.55",
      "on": [
       "Microsoft Edge (Chromium-based)"
@@ -3853,6 +9646,13 @@
     "Chrome"
    ],
    "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.153",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
     {
      "kb": "",
      "build": "159.0.4402.55",
@@ -5493,6 +11293,13 @@
     "Chrome"
    ],
    "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.153",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
     {
      "kb": "",
      "build": "159.0.4402.55",
