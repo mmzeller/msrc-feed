@@ -1,13 +1,13 @@
 {
  "source": "Microsoft Security Update Guide (CVRF API v3.0)",
- "updated": "2026-12-19T05:20:39.192Z",
+ "updated": "2026-12-19T12:19:54.675Z",
  "windowDays": 60,
  "months": [
   "2026-Dec",
   "2026-Nov",
   "2026-Oct"
  ],
- "count": 4037,
+ "count": 4040,
  "records": [
   {
    "cve": "CVE-2026-153096",
@@ -237442,6 +237442,112 @@
      "build": "153.0.4234.46",
      "on": [
       "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-119379",
+   "title": "SQLite before 3.54.0 Heap Buffer Overflow via Session Extension sessionUpdateFind()",
+   "released": "2026-10-31T01:05:15.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 7.8,
+   "oob": true,
+   "noAction": false,
+   "names": [
+    "Microsoft Visual Studio 2026 version 18.11",
+    "Microsoft Visual Studio 2026 version 18.14",
+    "azl4 sqlite 3.50.2-7.azl4 on Azure Linux 4.0",
+    "azl4 sqlite2 2.8.17-50.azl4 on Azure Linux 4.0",
+    "Microsoft Visual Studio 2026 version 18.13"
+   ],
+   "tags": [
+    "Mariner",
+    "VulnCheck"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "0:3.50.2-9.azl4",
+     "on": [
+      "azl4 sqlite 3.50.2-7.azl4 on Azure Linux 4.0"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-119374",
+   "title": "SQLite before 3.54.0 Heap Buffer Overflow via FTS5 fts5DoSecureDelete()",
+   "released": "2026-10-31T01:04:50.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 7.8,
+   "oob": true,
+   "noAction": false,
+   "names": [
+    "Microsoft Visual Studio 2026 version 18.11",
+    "Microsoft Visual Studio 2026 version 18.13",
+    "azl4 sqlite 3.50.2-7.azl4 on Azure Linux 4.0",
+    "azl4 sqlite2 2.8.17-50.azl4 on Azure Linux 4.0",
+    "azl3 sqlite 3.44.0-4 on Azure Linux 3.0",
+    "Microsoft Visual Studio 2026 version 18.14"
+   ],
+   "tags": [
+    "Mariner",
+    "VulnCheck"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "0:3.50.2-9.azl4",
+     "on": [
+      "azl4 sqlite 3.50.2-7.azl4 on Azure Linux 4.0"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "3.44.0-5",
+     "on": [
+      "azl3 sqlite 3.44.0-4 on Azure Linux 3.0"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-119373",
+   "title": "SQLite before 3.54.0 FTS5 Heap Buffer Overflow via fts5MergeRowidLists()",
+   "released": "2026-10-31T01:04:44.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 7.8,
+   "oob": true,
+   "noAction": false,
+   "names": [
+    "Microsoft Visual Studio 2026 version 18.13",
+    "azl4 sqlite 3.50.2-7.azl4 on Azure Linux 4.0",
+    "azl4 sqlite2 2.8.17-50.azl4 on Azure Linux 4.0",
+    "azl3 sqlite 3.44.0-4 on Azure Linux 3.0",
+    "Microsoft Visual Studio 2026 version 18.11",
+    "Microsoft Visual Studio 2026 version 18.14"
+   ],
+   "tags": [
+    "Mariner",
+    "VulnCheck"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "0:3.50.2-9.azl4",
+     "on": [
+      "azl4 sqlite 3.50.2-7.azl4 on Azure Linux 4.0"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "3.44.0-5",
+     "on": [
+      "azl3 sqlite 3.44.0-4 on Azure Linux 3.0"
      ]
     }
    ]
