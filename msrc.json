@@ -1,13 +1,13 @@
 {
  "source": "Microsoft Security Update Guide (CVRF API v3.0)",
- "updated": "2026-12-19T12:19:54.675Z",
+ "updated": "2026-12-21T10:43:03.448Z",
  "windowDays": 60,
  "months": [
   "2026-Dec",
   "2026-Nov",
   "2026-Oct"
  ],
- "count": 4040,
+ "count": 4034,
  "records": [
   {
    "cve": "CVE-2026-153096",
@@ -249699,114 +249699,6 @@
      ]
     }
    ]
-  },
-  {
-   "cve": "CVE-2026-105014",
-   "title": "Azure Pipelines Remote Code Execution Vulnerability",
-   "released": "2026-10-22T07:00:00.000Z",
-   "severity": "Critical",
-   "exploited": false,
-   "score": 9.1,
-   "oob": false,
-   "noAction": true,
-   "names": [
-    "Azure Pipelines"
-   ],
-   "tags": [
-    "Azure Pipelines",
-    "Microsoft"
-   ],
-   "fixes": []
-  },
-  {
-   "cve": "CVE-2026-108456",
-   "title": "Azure AI Foundry Elevation of Privilege Vulnerability",
-   "released": "2026-10-22T07:00:00.000Z",
-   "severity": "Critical",
-   "exploited": false,
-   "score": 7.7,
-   "oob": false,
-   "noAction": true,
-   "names": [
-    "Azure AI Foundry"
-   ],
-   "tags": [
-    "Azure AI Foundry",
-    "Microsoft"
-   ],
-   "fixes": []
-  },
-  {
-   "cve": "CVE-2026-110063",
-   "title": "VM Inspector for Azure Virtual Machines Elevation of Privilege Vulnerability",
-   "released": "2026-10-22T07:00:00.000Z",
-   "severity": "Critical",
-   "exploited": false,
-   "score": 10,
-   "oob": false,
-   "noAction": true,
-   "names": [
-    "VM Inspector for Azure Virtual Machines"
-   ],
-   "tags": [
-    "VM Inspector for Azure Virtual Machines",
-    "Microsoft"
-   ],
-   "fixes": []
-  },
-  {
-   "cve": "CVE-2026-83938",
-   "title": "Azure Kubernetes Configuration Service Elevation of Privilege Vulnerability",
-   "released": "2026-10-22T07:00:00.000Z",
-   "severity": "Critical",
-   "exploited": false,
-   "score": 10,
-   "oob": false,
-   "noAction": true,
-   "names": [
-    "Azure Kubernetes Configuration Service"
-   ],
-   "tags": [
-    "Azure Kubernetes Configuration Service",
-    "Microsoft"
-   ],
-   "fixes": []
-  },
-  {
-   "cve": "CVE-2026-96185",
-   "title": "Microsoft Exchange Online Remote Code Execution Vulnerability",
-   "released": "2026-10-22T07:00:00.000Z",
-   "severity": "Critical",
-   "exploited": false,
-   "score": 7.5,
-   "oob": false,
-   "noAction": true,
-   "names": [
-    "Microsoft Exchange Online"
-   ],
-   "tags": [
-    "Microsoft Exchange Online",
-    "Microsoft"
-   ],
-   "fixes": []
-  },
-  {
-   "cve": "CVE-2026-97785",
-   "title": "AAD App Proxy Elevation of Privilege Vulnerability",
-   "released": "2026-10-22T07:00:00.000Z",
-   "severity": "Critical",
-   "exploited": false,
-   "score": 10,
-   "oob": false,
-   "noAction": true,
-   "names": [
-    "Microsoft Entra application proxy"
-   ],
-   "tags": [
-    "AAD App Proxy",
-    "Microsoft"
-   ],
-   "fixes": []
   }
  ]
 }
