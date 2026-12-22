@@ -1,14 +1,534 @@
 {
  "source": "Microsoft Security Update Guide (CVRF API v3.0)",
- "updated": "2026-12-21T21:07:12.142Z",
+ "updated": "2026-12-22T19:23:32.489Z",
  "windowDays": 60,
  "months": [
   "2026-Dec",
   "2026-Nov",
   "2026-Oct"
  ],
- "count": 3681,
+ "count": 3701,
  "records": [
+  {
+   "cve": "CVE-2026-141702",
+   "title": "Chromium: Use after free in PageInfo in Google Chrome",
+   "released": "2026-12-22T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-141908",
+   "title": "Chromium: Use after free in FedCM in Google Chrome",
+   "released": "2026-12-22T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153237",
+   "title": "Chromium: Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome",
+   "released": "2026-12-22T08:00:00.000Z",
+   "severity": "Moderate",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-153241",
+   "title": "Chromium: Buffer overflow in Tint in Google Chrome on on Android",
+   "released": "2026-12-22T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "159.0.4402.70",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-155242",
+   "title": "Chromium: Use after free in FileAPI in Google Chrome",
+   "released": "2026-12-22T08:00:00.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-155244",
+   "title": "Chromium: Incorrect authorization in Downloads in Google Chrome",
+   "released": "2026-12-22T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-155247",
+   "title": "Chromium: Use after free in Prerender in Google Chrome",
+   "released": "2026-12-22T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-155248",
+   "title": "Chromium: Use after free in FileSystem in Google Chrome",
+   "released": "2026-12-22T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-155250",
+   "title": "Chromium: Improper state validation in Storage in Google Chrome",
+   "released": "2026-12-22T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-155251",
+   "title": "Chromium: Concurrent execution using shared resource with improper synchronization in Interstitials in Google Chrome",
+   "released": "2026-12-22T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-155252",
+   "title": "Chromium: Integer overflow in Scroll in Google Chrome",
+   "released": "2026-12-22T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 8.1,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-155255",
+   "title": "Chromium: Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android",
+   "released": "2026-12-22T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 7.4,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-155256",
+   "title": "Chromium: UI misrepresentation in Animation in Google Chrome",
+   "released": "2026-12-22T08:00:00.000Z",
+   "severity": "Moderate",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-155257",
+   "title": "Chromium: Incorrect authorization in Scroll in Google Chrome",
+   "released": "2026-12-22T08:00:00.000Z",
+   "severity": "Low",
+   "exploited": false,
+   "score": 4.3,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-141858",
+   "title": "Chromium: Use after free in WebRTC in Google Chrome",
+   "released": "2026-12-19T00:01:24.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-141842",
+   "title": "Chromium: Incorrect authorization in FileSystem in Google Chrome",
+   "released": "2026-12-19T00:01:17.000Z",
+   "severity": "Low",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-141823",
+   "title": "Chromium: Use after free in Accessibility in Google Chrome",
+   "released": "2026-12-19T00:01:09.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-141800",
+   "title": "Chromium: Incorrect authorization in FileSystem in Google Chrome",
+   "released": "2026-12-19T00:00:59.000Z",
+   "severity": "Low",
+   "exploited": false,
+   "score": 9.6,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-141762",
+   "title": "Chromium: Incorrect authorization in Input in Google Chrome",
+   "released": "2026-12-19T00:00:50.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 6.5,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-141751",
+   "title": "Chromium: Use after free in Writing Assistance in Google Chrome",
+   "released": "2026-12-19T00:00:42.000Z",
+   "severity": "Critical",
+   "exploited": false,
+   "score": 4.7,
+   "oob": false,
+   "noAction": false,
+   "names": [
+    "Microsoft Edge (Chromium-based)"
+   ],
+   "tags": [
+    "Microsoft Edge (Chromium-based)",
+    "Chrome"
+   ],
+   "fixes": [
+    {
+     "kb": "",
+     "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    }
+   ]
+  },
   {
    "cve": "CVE-2026-153096",
    "title": "Chromium: Type confusion in V8 in Google Chrome",
@@ -5954,7 +6474,7 @@
   },
   {
    "cve": "CVE-2026-126882",
-   "title": "Chromium: Information leak",
+   "title": "Chromium: Information leak in Skia in Google Chrome",
    "released": "2026-12-16T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
@@ -5975,12 +6495,19 @@
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
+    },
+    {
+     "kb": "",
+     "build": "157.0.4341.57",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
     }
    ]
   },
   {
    "cve": "CVE-2026-134401",
-   "title": "Chromium: Improper input validation",
+   "title": "Chromium: Improper input validation in Variations in Google Chrome",
    "released": "2026-12-16T08:00:00.000Z",
    "severity": "Critical",
    "exploited": false,
@@ -5997,7 +6524,7 @@
    "fixes": [
     {
      "kb": "",
-     "build": "158.0.4370.45",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -102768,11 +103295,11 @@
   },
   {
    "cve": "CVE-2026-141682",
-   "title": "Chromium: Type confusion in Sources.",
+   "title": "Chromium: Type confusion in Sources in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
    "names": [
@@ -102912,11 +103439,11 @@
   },
   {
    "cve": "CVE-2026-141687",
-   "title": "Chromium: Use after free in SVG.",
+   "title": "Chromium: Use after free in SVG in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Critical",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
    "names": [
@@ -102930,6 +103457,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -103224,11 +103758,11 @@
   },
   {
    "cve": "CVE-2026-141701",
-   "title": "Chromium: Use after free in Chromoting.",
+   "title": "Chromium: Use after free in Chromoting in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 9.6,
    "oob": false,
    "noAction": false,
    "names": [
@@ -103242,6 +103776,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -103276,11 +103817,11 @@
   },
   {
    "cve": "CVE-2026-141704",
-   "title": "Chromium: Out of bounds read in Skia.",
+   "title": "Chromium: Out of bounds read in Skia in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 4.7,
    "oob": false,
    "noAction": false,
    "names": [
@@ -103294,6 +103835,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.98",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -103536,11 +104084,11 @@
   },
   {
    "cve": "CVE-2026-141714",
-   "title": "Chromium: Use after free in FedCM.",
+   "title": "Chromium: Use after free in FedCM in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 9.6,
    "oob": false,
    "noAction": false,
    "names": [
@@ -103554,6 +104102,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -103862,11 +104417,11 @@
   },
   {
    "cve": "CVE-2026-141726",
-   "title": "Chromium: Out of bounds read in FileSystem.",
+   "title": "Chromium: Out of bounds read in FileSystem in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 4.7,
    "oob": false,
    "noAction": false,
    "names": [
@@ -103880,6 +104435,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -103992,11 +104554,11 @@
   },
   {
    "cve": "CVE-2026-141732",
-   "title": "Chromium: Use after free in Skia.",
+   "title": "Chromium: Use after free in Skia in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
    "names": [
@@ -104010,6 +104572,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.98",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -104148,11 +104717,11 @@
   },
   {
    "cve": "CVE-2026-141738",
-   "title": "Chromium: Use after free in ANGLE.",
+   "title": "Chromium: Use after free in ANGLE in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.3,
    "oob": false,
    "noAction": false,
    "names": [
@@ -104166,6 +104735,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.98",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -104623,11 +105199,11 @@
   },
   {
    "cve": "CVE-2026-141759",
-   "title": "Chromium: Buffer overflow in Skia.",
+   "title": "Chromium: Buffer overflow in Skia in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Moderate",
    "exploited": false,
-   "score": 0,
+   "score": 7.5,
    "oob": false,
    "noAction": false,
    "names": [
@@ -104644,16 +105220,23 @@
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.98",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
     }
    ]
   },
   {
    "cve": "CVE-2026-141760",
-   "title": "Chromium: Out of bounds write in Loader.",
+   "title": "Chromium: Out of bounds write in Loader in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
    "names": [
@@ -104667,6 +105250,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -104760,11 +105350,11 @@
   },
   {
    "cve": "CVE-2026-141766",
-   "title": "Chromium: Use after free in Network.",
+   "title": "Chromium: Use after free in Network in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 9.6,
    "oob": false,
    "noAction": false,
    "names": [
@@ -104778,6 +105368,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -104949,11 +105546,11 @@
   },
   {
    "cve": "CVE-2026-141774",
-   "title": "Chromium: Use after free in Safebrowsing.",
+   "title": "Chromium: Use after free in Safebrowsing in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
    "names": [
@@ -104970,16 +105567,23 @@
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
     }
    ]
   },
   {
    "cve": "CVE-2026-141775",
-   "title": "Chromium: Buffer overflow in Skia.",
+   "title": "Chromium: Buffer overflow in Skia in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 7.5,
    "oob": false,
    "noAction": false,
    "names": [
@@ -104993,6 +105597,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.98",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -105131,11 +105742,11 @@
   },
   {
    "cve": "CVE-2026-141782",
-   "title": "Chromium: Use after free in Bluetooth.",
+   "title": "Chromium: Use after free in Bluetooth in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 9.6,
    "oob": false,
    "noAction": false,
    "names": [
@@ -105149,6 +105760,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -105287,11 +105905,11 @@
   },
   {
    "cve": "CVE-2026-141791",
-   "title": "Chromium: Type confusion in V8.",
+   "title": "Chromium: Type confusion in V8 in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
    "names": [
@@ -105859,11 +106477,11 @@
   },
   {
    "cve": "CVE-2026-141818",
-   "title": "Chromium: Missing authorization in V8.",
+   "title": "Chromium: Missing authorization in V8 in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 6.5,
    "oob": false,
    "noAction": false,
    "names": [
@@ -105877,6 +106495,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.98",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -106282,11 +106907,11 @@
   },
   {
    "cve": "CVE-2026-141835",
-   "title": "Chromium: Buffer overflow in Skia.",
+   "title": "Chromium: Buffer overflow in Skia in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.3,
    "oob": false,
    "noAction": false,
    "names": [
@@ -106300,6 +106925,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.98",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -106360,11 +106992,11 @@
   },
   {
    "cve": "CVE-2026-141838",
-   "title": "Chromium: Type confusion in Sources.",
+   "title": "Chromium: Type confusion in Sources in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
    "names": [
@@ -106438,11 +107070,11 @@
   },
   {
    "cve": "CVE-2026-141843",
-   "title": "Chromium: Use after free in PDF.",
+   "title": "Chromium: Use after free in PDF in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
    "names": [
@@ -106456,6 +107088,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -106568,11 +107207,11 @@
   },
   {
    "cve": "CVE-2026-141849",
-   "title": "Chromium: Uninitialized resource in GPU.",
+   "title": "Chromium: Uninitialized resource in GPU in Google Chrome on on Windows",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 3.4,
    "oob": false,
    "noAction": false,
    "names": [
@@ -106589,16 +107228,23 @@
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
     }
    ]
   },
   {
    "cve": "CVE-2026-141850",
-   "title": "Chromium: Use after free in V8.",
+   "title": "Chromium: Use after free in V8 in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
    "names": [
@@ -106776,11 +107422,11 @@
   },
   {
    "cve": "CVE-2026-141859",
-   "title": "Chromium: Use after free in FedCM.",
+   "title": "Chromium: Use after free in FedCM in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 9.6,
    "oob": false,
    "noAction": false,
    "names": [
@@ -106794,6 +107440,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -107114,11 +107767,11 @@
   },
   {
    "cve": "CVE-2026-141872",
-   "title": "Chromium: Buffer overflow in V8.",
+   "title": "Chromium: Buffer overflow in V8 in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
    "names": [
@@ -107132,6 +107785,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -107303,11 +107963,11 @@
   },
   {
    "cve": "CVE-2026-141879",
-   "title": "Chromium: Use after free in GarbageCollection.",
+   "title": "Chromium: Use after free in GarbageCollection in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
    "names": [
@@ -107321,6 +107981,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -107355,11 +108022,11 @@
   },
   {
    "cve": "CVE-2026-141881",
-   "title": "Chromium: Use after free in Animation.",
+   "title": "Chromium: Use after free in Animation in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
    "names": [
@@ -107376,16 +108043,23 @@
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
     }
    ]
   },
   {
    "cve": "CVE-2026-141882",
-   "title": "Chromium: Use after free in Input.",
+   "title": "Chromium: Use after free in Input in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.8,
    "oob": false,
    "noAction": false,
    "names": [
@@ -107399,6 +108073,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -107433,11 +108114,11 @@
   },
   {
    "cve": "CVE-2026-141884",
-   "title": "Chromium: Use after free in FedCM.",
+   "title": "Chromium: Use after free in FedCM in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 9.6,
    "oob": false,
    "noAction": false,
    "names": [
@@ -107451,6 +108132,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -107537,11 +108225,11 @@
   },
   {
    "cve": "CVE-2026-141889",
-   "title": "Chromium: Use after free in Plugins.",
+   "title": "Chromium: Use after free in Plugins in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 9.6,
    "oob": false,
    "noAction": false,
    "names": [
@@ -107555,6 +108243,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -107589,11 +108284,11 @@
   },
   {
    "cve": "CVE-2026-141891",
-   "title": "Chromium: Information leak in Input.",
+   "title": "Chromium: Information leak in Input in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Moderate",
    "exploited": false,
-   "score": 0,
+   "score": 6.5,
    "oob": false,
    "noAction": false,
    "names": [
@@ -107607,6 +108302,13 @@
     {
      "kb": "",
      "build": "158.0.4370.61",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
@@ -107823,11 +108525,11 @@
   },
   {
    "cve": "CVE-2026-141900",
-   "title": "Chromium: Out of bounds read in Network.",
+   "title": "Chromium: Out of bounds read in Network in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 3.4,
    "oob": false,
    "noAction": false,
    "names": [
@@ -107844,16 +108546,23 @@
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
     }
    ]
   },
   {
    "cve": "CVE-2026-141901",
-   "title": "Chromium: Improper state validation in V8.",
+   "title": "Chromium: Improper state validation in V8 in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 8.1,
    "oob": false,
    "noAction": false,
    "names": [
@@ -107979,11 +108688,11 @@
   },
   {
    "cve": "CVE-2026-141906",
-   "title": "Chromium: Out of bounds read in FileSystem.",
+   "title": "Chromium: Out of bounds read in FileSystem in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 4.7,
    "oob": false,
    "noAction": false,
    "names": [
@@ -108000,16 +108709,23 @@
      "on": [
       "Microsoft Edge (Chromium-based)"
      ]
+    },
+    {
+     "kb": "",
+     "build": "156.0.4314.110",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
     }
    ]
   },
   {
    "cve": "CVE-2026-141907",
-   "title": "Chromium: Out of bounds read in Internationalization.",
+   "title": "Chromium: Out of bounds read in Internationalization in Google Chrome",
    "released": "2026-12-08T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
-   "score": 0,
+   "score": 4.3,
    "oob": false,
    "noAction": false,
    "names": [
