@@ -1,14 +1,44 @@
 {
  "source": "Microsoft Security Update Guide (CVRF API v3.0)",
- "updated": "2026-12-22T19:23:32.489Z",
+ "updated": "2026-12-24T01:30:40.723Z",
  "windowDays": 60,
  "months": [
   "2026-Dec",
   "2026-Nov",
   "2026-Oct"
  ],
- "count": 3701,
+ "count": 3702,
  "records": [
+  {
+   "cve": "ADV260003",
+   "title": "SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
+   "released": "2026-12-23T08:00:00.000Z",
+   "severity": "Important",
+   "exploited": false,
+   "score": 7.4,
+   "oob": true,
+   "noAction": false,
+   "names": [
+    "Windows Server 2022 (Server Core installation)",
+    "Windows Server 2025 (Server Core installation)",
+    "Windows 11 Version 24H2 for ARM64-based Systems",
+    "Windows 11 Version 26H1 for ARM64-based Systems",
+    "Windows 11 Version 25H2 for ARM64-based Systems",
+    "Windows 11 Version 26H2 for x64-based Systems",
+    "Windows Server 2025",
+    "Windows 11 Version 25H2 for x64-based Systems",
+    "Windows 11 version 26H1 for x64-based Systems",
+    "Windows 11 Version 23H2 for x64-based Systems",
+    "Windows 11 Version 23H2 for ARM64-based Systems",
+    "Windows 11 Version 26H2 for ARM64-based Systems",
+    "Windows Server 2022",
+    "Windows 11 Version 24H2 for x64-based Systems"
+   ],
+   "tags": [
+    "Windows SMB"
+   ],
+   "fixes": []
+  },
   {
    "cve": "CVE-2026-141702",
    "title": "Chromium: Use after free in PageInfo in Google Chrome",
