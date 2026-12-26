@@ -1,13 +1,13 @@
 {
  "source": "Microsoft Security Update Guide (CVRF API v3.0)",
- "updated": "2026-12-26T01:15:04.618Z",
+ "updated": "2026-12-26T10:09:06.878Z",
  "windowDays": 60,
  "months": [
   "2026-Dec",
   "2026-Nov",
   "2026-Oct"
  ],
- "count": 3606,
+ "count": 3602,
  "records": [
   {
    "cve": "ADV260003",
@@ -238344,110 +238344,6 @@
      "build": "17.14.44",
      "on": [
       "Microsoft Visual Studio 2022 version 17.14"
-     ]
-    }
-   ]
-  },
-  {
-   "cve": "CVE-2026-20942",
-   "title": "Microsoft Edge (Chromium-based) Spoofing Vulnerability",
-   "released": "2026-10-27T07:00:00.000Z",
-   "severity": "Low",
-   "exploited": false,
-   "score": 4.3,
-   "oob": false,
-   "noAction": false,
-   "names": [
-    "Microsoft Edge (Chromium-based)"
-   ],
-   "tags": [
-    "Microsoft Edge (Chromium-based)",
-    "Microsoft"
-   ],
-   "fixes": [
-    {
-     "kb": "",
-     "build": "156.0.4314.42",
-     "on": [
-      "Microsoft Edge (Chromium-based)"
-     ]
-    }
-   ]
-  },
-  {
-   "cve": "CVE-2026-62765",
-   "title": "Microsoft Edge (Chromium-based) Remote Code Execution Vulnerability",
-   "released": "2026-10-27T07:00:00.000Z",
-   "severity": "Important",
-   "exploited": false,
-   "score": 7.5,
-   "oob": false,
-   "noAction": false,
-   "names": [
-    "Microsoft Edge (Chromium-based)"
-   ],
-   "tags": [
-    "Microsoft Edge (Chromium-based)",
-    "Microsoft"
-   ],
-   "fixes": [
-    {
-     "kb": "",
-     "build": "149.0.4022.62",
-     "on": [
-      "Microsoft Edge (Chromium-based)"
-     ]
-    }
-   ]
-  },
-  {
-   "cve": "CVE-2026-88078",
-   "title": "Microsoft Edge (Chromium-based) Spoofing Vulnerability",
-   "released": "2026-10-27T07:00:00.000Z",
-   "severity": "Moderate",
-   "exploited": false,
-   "score": 4.3,
-   "oob": false,
-   "noAction": false,
-   "names": [
-    "Microsoft Edge (Chromium-based)"
-   ],
-   "tags": [
-    "Microsoft Edge (Chromium-based)",
-    "Microsoft"
-   ],
-   "fixes": [
-    {
-     "kb": "",
-     "build": "156.0.4314.42",
-     "on": [
-      "Microsoft Edge (Chromium-based)"
-     ]
-    }
-   ]
-  },
-  {
-   "cve": "CVE-2026-96196",
-   "title": "Microsoft Edge (Chromium-based) Security Feature Bypass Vulnerability",
-   "released": "2026-10-27T07:00:00.000Z",
-   "severity": "Important",
-   "exploited": false,
-   "score": 8.8,
-   "oob": false,
-   "noAction": false,
-   "names": [
-    "Microsoft Edge (Chromium-based)"
-   ],
-   "tags": [
-    "Microsoft Edge (Chromium-based)",
-    "Microsoft"
-   ],
-   "fixes": [
-    {
-     "kb": "",
-     "build": "156.0.4314.50",
-     "on": [
-      "Microsoft Edge (Chromium-based)"
      ]
     }
    ]
