@@ -1,6 +1,6 @@
 {
  "source": "Microsoft Security Update Guide (CVRF API v3.0)",
- "updated": "2026-12-26T10:09:06.878Z",
+ "updated": "2026-12-28T22:34:01.779Z",
  "windowDays": 60,
  "months": [
   "2026-Dec",
@@ -128104,7 +128104,7 @@
   },
   {
    "cve": "CVE-2026-126855",
-   "title": "Chromium: Missing authorization",
+   "title": "Chromium: Missing authorization in ImageCapture in Google Chrome",
    "released": "2026-11-21T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
@@ -128121,6 +128121,13 @@
    "fixes": [
     {
      "kb": "",
+     "build": "157.0.4341.57",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
      "build": "158.0.4370.33",
      "on": [
       "Microsoft Edge (Chromium-based)"
@@ -128130,7 +128137,7 @@
   },
   {
    "cve": "CVE-2026-126860",
-   "title": "Chromium: Incorrect authorization",
+   "title": "Chromium: Incorrect authorization in FileSystem in Google Chrome",
    "released": "2026-11-21T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
@@ -128145,6 +128152,13 @@
     "Chrome"
    ],
    "fixes": [
+    {
+     "kb": "",
+     "build": "157.0.4341.57",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
     {
      "kb": "",
      "build": "158.0.4370.33",
@@ -128156,7 +128170,7 @@
   },
   {
    "cve": "CVE-2026-126867",
-   "title": "Chromium: Use after free",
+   "title": "Chromium: Use after free in Browser in Google Chrome on on Windows",
    "released": "2026-11-21T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
@@ -128171,6 +128185,13 @@
     "Chrome"
    ],
    "fixes": [
+    {
+     "kb": "",
+     "build": "157.0.4341.57",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
     {
      "kb": "",
      "build": "158.0.4370.33",
@@ -128182,7 +128203,7 @@
   },
   {
    "cve": "CVE-2026-126890",
-   "title": "Chromium: Out of bounds read",
+   "title": "Chromium: Out of bounds read in Media in Google Chrome",
    "released": "2026-11-21T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
@@ -128197,6 +128218,13 @@
     "Chrome"
    ],
    "fixes": [
+    {
+     "kb": "",
+     "build": "157.0.4341.57",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
     {
      "kb": "",
      "build": "158.0.4370.33",
@@ -128208,7 +128236,7 @@
   },
   {
    "cve": "CVE-2026-126899",
-   "title": "Chromium: Use after free",
+   "title": "Chromium: Use after free in Elements in Google Chrome",
    "released": "2026-11-21T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
@@ -128225,6 +128253,13 @@
    "fixes": [
     {
      "kb": "",
+     "build": "157.0.4341.57",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
      "build": "158.0.4370.33",
      "on": [
       "Microsoft Edge (Chromium-based)"
@@ -128234,7 +128269,7 @@
   },
   {
    "cve": "CVE-2026-126904",
-   "title": "Chromium: Use after free",
+   "title": "Chromium: Use after free in Compositing in Google Chrome",
    "released": "2026-11-21T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
@@ -128251,6 +128286,13 @@
    "fixes": [
     {
      "kb": "",
+     "build": "157.0.4341.57",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
+    {
+     "kb": "",
      "build": "158.0.4370.33",
      "on": [
       "Microsoft Edge (Chromium-based)"
@@ -128260,7 +128302,7 @@
   },
   {
    "cve": "CVE-2026-126909",
-   "title": "Chromium: Use after free",
+   "title": "Chromium: Use after free in Passwords in Google Chrome",
    "released": "2026-11-21T08:00:00.000Z",
    "severity": "Important",
    "exploited": false,
@@ -128275,6 +128317,13 @@
     "Chrome"
    ],
    "fixes": [
+    {
+     "kb": "",
+     "build": "157.0.4341.57",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
     {
      "kb": "",
      "build": "158.0.4370.33",
@@ -133616,7 +133665,7 @@
   },
   {
    "cve": "CVE-2026-121083",
-   "title": "Chromium: Use after free",
+   "title": "Chromium: Use after free in Compositing in Google Chrome",
    "released": "2026-11-11T12:00:00.000Z",
    "severity": "Important",
    "exploited": false,
@@ -133631,6 +133680,13 @@
     "Chrome"
    ],
    "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.153",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
     {
      "kb": "",
      "build": "157.0.4341.42",
@@ -134417,7 +134473,7 @@
   },
   {
    "cve": "CVE-2026-121185",
-   "title": "Chromium: Use after free",
+   "title": "Chromium: Use after free in PictureInPicture in Google Chrome",
    "released": "2026-11-11T12:00:00.000Z",
    "severity": "Important",
    "exploited": false,
@@ -134432,6 +134488,13 @@
     "Chrome"
    ],
    "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
     {
      "kb": "",
      "build": "157.0.4341.42",
@@ -134495,7 +134558,7 @@
   },
   {
    "cve": "CVE-2026-121189",
-   "title": "Chromium: Use after free",
+   "title": "Chromium: Use after free in Browser in Google Chrome",
    "released": "2026-11-11T12:00:00.000Z",
    "severity": "Low",
    "exploited": false,
@@ -134510,6 +134573,13 @@
     "Chrome"
    ],
    "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.155",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
     {
      "kb": "",
      "build": "157.0.4341.42",
@@ -196680,15 +196750,7 @@
     "Azure DevOps Server",
     "Microsoft"
    ],
-   "fixes": [
-    {
-     "kb": "",
-     "build": "20260304.1",
-     "on": [
-      "Azure DevOps Server 2025"
-     ]
-    }
-   ]
+   "fixes": []
   },
   {
    "cve": "CVE-2026-120785",
@@ -233922,7 +233984,7 @@
   },
   {
    "cve": "CVE-2026-121118",
-   "title": "Chromium: Use after free",
+   "title": "Chromium: Use after free in SVG in Google Chrome",
    "released": "2026-11-05T21:24:14.000Z",
    "severity": "Important",
    "exploited": false,
@@ -233937,6 +233999,13 @@
     "Chrome"
    ],
    "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.153",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
     {
      "kb": "",
      "build": "157.0.4341.42",
@@ -236044,7 +236113,7 @@
   },
   {
    "cve": "CVE-2026-121035",
-   "title": "Chromium: Use after free",
+   "title": "Chromium: Use after free in Prerender in Google Chrome",
    "released": "2026-11-05T21:16:30.000Z",
    "severity": "Critical",
    "exploited": false,
@@ -236059,6 +236128,13 @@
     "Chrome"
    ],
    "fixes": [
+    {
+     "kb": "",
+     "build": "156.0.4314.153",
+     "on": [
+      "Microsoft Edge (Chromium-based)"
+     ]
+    },
     {
      "kb": "",
      "build": "157.0.4341.42",
