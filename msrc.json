@@ -1,13 +1,13 @@
 {
  "source": "Microsoft Security Update Guide (CVRF API v3.0)",
- "updated": "2026-12-28T22:34:01.779Z",
+ "updated": "2026-12-29T07:16:09.229Z",
  "windowDays": 60,
  "months": [
   "2026-Dec",
   "2026-Nov",
   "2026-Oct"
  ],
- "count": 3602,
+ "count": 3601,
  "records": [
   {
    "cve": "ADV260003",
@@ -238370,56 +238370,6 @@
      "build": "3.44.0-5",
      "on": [
       "azl3 sqlite 3.44.0-4 on Azure Linux 3.0"
-     ]
-    }
-   ]
-  },
-  {
-   "cve": "CVE-2026-118147",
-   "title": "Visual Studio Spoofing Vulnerability",
-   "released": "2026-10-30T07:00:00.000Z",
-   "severity": "Important",
-   "exploited": false,
-   "score": 7.4,
-   "oob": true,
-   "noAction": false,
-   "names": [
-    "Microsoft Visual Studio 2026 version 18.11",
-    "Microsoft Visual Studio 2017 version 15.9",
-    "Microsoft Visual Studio 2019 version 16.11",
-    "Microsoft Visual Studio 2022 version 17.14"
-   ],
-   "tags": [
-    "Visual Studio",
-    "Microsoft"
-   ],
-   "fixes": [
-    {
-     "kb": "",
-     "build": "18.11.3",
-     "on": [
-      "Microsoft Visual Studio 2026 version 18.11"
-     ]
-    },
-    {
-     "kb": "",
-     "build": "15.9.84",
-     "on": [
-      "Microsoft Visual Studio 2017 version 15.9"
-     ]
-    },
-    {
-     "kb": "",
-     "build": "16.11.62",
-     "on": [
-      "Microsoft Visual Studio 2019 version 16.11"
-     ]
-    },
-    {
-     "kb": "",
-     "build": "17.14.44",
-     "on": [
-      "Microsoft Visual Studio 2022 version 17.14"
      ]
     }
    ]
