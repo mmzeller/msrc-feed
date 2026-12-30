@@ -1,6 +1,6 @@
 {
  "source": "Microsoft Security Update Guide (CVRF API v3.0)",
- "updated": "2026-12-30T19:01:37.437Z",
+ "updated": "2026-12-30T23:40:52.039Z",
  "windowDays": 60,
  "months": [
   "2026-Dec",
@@ -124249,7 +124249,15 @@
     "Remote Desktop Client",
     "Microsoft"
    ],
-   "fixes": []
+   "fixes": [
+    {
+     "kb": "",
+     "build": "4.2.7-14369",
+     "on": [
+      "RD Core Linux SDK on Linux"
+     ]
+    }
+   ]
   },
   {
    "cve": "CVE-2026-145338",
